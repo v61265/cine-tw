@@ -15,8 +15,7 @@
   "57a7b8a379a8": {
     "normalized_title": "黑球",
     "raw_titles": [
-      "黑球",
-      "（限定場）黑球"
+      "黑球"
     ],
     "sources": [
       "spot.org.tw",
@@ -55,8 +54,7 @@
   "ada4b7c71e4f": {
     "normalized_title": "盧丹的惡魔",
     "raw_titles": [
-      "盧丹的惡魔",
-      "（特別場）盧丹的惡魔"
+      "盧丹的惡魔"
     ],
     "sources": [
       "ambassador.com.tw",
@@ -95,16 +93,15 @@
   "0478cc591884": {
     "normalized_title": "袒裎相見",
     "raw_titles": [
-      "（口碑場）袒裎相見",
-      "袒裎相見(口碑場)"
+      "（口碑場）袒裎相見"
     ],
     "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
+      "ambassador.com.tw"
     ],
-    "director": "蘭斯奧本海姆",
+    "director": "Nathan Fielder",
     "original_title": null,
-    "year": 2026
+    "year": 2026,
+    "tmdb_id": 1765072
   },
   "ba8b8dfd2b42": {
     "normalized_title": "飢餓遊戲:黎明收割",
