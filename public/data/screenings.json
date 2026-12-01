@@ -1,98 +1,8 @@
 [
   {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-27T14:10:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-28T11:10:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-29T18:40:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-12-01T14:10:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-12-02T16:35:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-12-03T16:25:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
     "film_id": "57a7b8a379a8",
     "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-27T11:10:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-28T13:00:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-29T11:00:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": null,
-    "booking_platform": "onsite",
-    "source": "spot.org.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "spot-taipei",
-    "datetime_start": "2026-12-01T11:10:00",
+    "datetime_start": "2026-12-01T16:00:00",
     "format_raw": null,
     "language": null,
     "booking_url": null,
@@ -120,9 +30,9 @@
     "source": "spot.org.tw"
   },
   {
-    "film_id": "8916e0d5c21c",
+    "film_id": "57a7b8a379a8",
     "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-27T21:25:00",
+    "datetime_start": "2026-12-04T11:30:00",
     "format_raw": null,
     "language": null,
     "booking_url": null,
@@ -130,9 +40,9 @@
     "source": "spot.org.tw"
   },
   {
-    "film_id": "8916e0d5c21c",
+    "film_id": "57a7b8a379a8",
     "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-28T18:25:00",
+    "datetime_start": "2026-12-05T20:10:00",
     "format_raw": null,
     "language": null,
     "booking_url": null,
@@ -140,9 +50,49 @@
     "source": "spot.org.tw"
   },
   {
-    "film_id": "8916e0d5c21c",
+    "film_id": "57a7b8a379a8",
     "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-29T16:25:00",
+    "datetime_start": "2026-12-06T18:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "57a7b8a379a8",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-07T13:40:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "57a7b8a379a8",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-08T11:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "57a7b8a379a8",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-09T18:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "57a7b8a379a8",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-10T13:45:00",
     "format_raw": null,
     "language": null,
     "booking_url": null,
@@ -180,9 +130,9 @@
     "source": "spot.org.tw"
   },
   {
-    "film_id": "cb1aff2042a6",
+    "film_id": "8916e0d5c21c",
     "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-27T19:00:00",
+    "datetime_start": "2026-12-04T16:40:00",
     "format_raw": null,
     "language": null,
     "booking_url": null,
@@ -190,9 +140,9 @@
     "source": "spot.org.tw"
   },
   {
-    "film_id": "cb1aff2042a6",
+    "film_id": "8916e0d5c21c",
     "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-28T16:00:00",
+    "datetime_start": "2026-12-05T15:45:00",
     "format_raw": null,
     "language": null,
     "booking_url": null,
@@ -200,9 +150,49 @@
     "source": "spot.org.tw"
   },
   {
-    "film_id": "cb1aff2042a6",
+    "film_id": "8916e0d5c21c",
     "cinema_id": "spot-taipei",
-    "datetime_start": "2026-11-29T14:00:00",
+    "datetime_start": "2026-12-06T13:35:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "8916e0d5c21c",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-07T18:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "8916e0d5c21c",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-08T21:15:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "8916e0d5c21c",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-09T16:05:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "8916e0d5c21c",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-10T11:30:00",
     "format_raw": null,
     "language": null,
     "booking_url": null,
@@ -240,34 +230,144 @@
     "source": "spot.org.tw"
   },
   {
-    "film_id": "ada4b7c71e4f",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧英文版)盧丹的惡魔",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
+    "film_id": "cb1aff2042a6",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-04T21:05:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
   },
   {
-    "film_id": "ada4b7c71e4f",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T16:50:00",
-    "format_raw": "(數位‧英文版)盧丹的惡魔",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
+    "film_id": "cb1aff2042a6",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-05T13:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
   },
   {
-    "film_id": "ada4b7c71e4f",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T22:10:00",
-    "format_raw": "(數位‧英文版)盧丹的惡魔",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
+    "film_id": "cb1aff2042a6",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-06T11:10:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "cb1aff2042a6",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-07T21:05:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "cb1aff2042a6",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-08T16:40:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "cb1aff2042a6",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-09T11:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "cb1aff2042a6",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-10T18:55:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "1ee74e15887b",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-04T14:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "1ee74e15887b",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-05T11:10:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "1ee74e15887b",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-06T15:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "1ee74e15887b",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-07T11:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "1ee74e15887b",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-08T14:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "1ee74e15887b",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-09T13:55:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
+  },
+  {
+    "film_id": "1ee74e15887b",
+    "cinema_id": "spot-taipei",
+    "datetime_start": "2026-12-10T16:45:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": null,
+    "booking_platform": "onsite",
+    "source": "spot.org.tw"
   },
   {
     "film_id": "ada4b7c71e4f",
@@ -356,496 +456,6 @@
     "format_raw": "(數位‧英文版)盧丹的惡魔",
     "language": "英文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T15:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T17:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T22:20:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T16:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T18:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T20:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T22:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T10:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T14:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T16:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T18:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T20:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T22:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T16:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T18:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T20:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T22:00:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T11:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T15:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T17:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T12:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T14:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T16:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T18:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T20:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T22:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T14:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T16:10:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T18:20:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T20:30:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T22:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T16:05:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T20:15:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T13:40:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T18:35:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T12:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T14:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T16:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T18:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T20:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0314ae5e446d",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T22:50:00",
-    "format_raw": "(數位‧英文版)門當父不對之親家駕到",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -2322,116 +1932,6 @@
   {
     "film_id": "cabf4a707a42",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T14:50:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T18:30:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T15:00:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T13:50:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T17:25:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T19:10:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T17:40:00",
-    "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cabf4a707a42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T11:00:00",
     "format_raw": "(數位‧中文版)庫洛魔法使 劇場版：被封印的卡片",
     "language": "中文版",
@@ -2762,26 +2262,6 @@
   {
     "film_id": "0478cc591884",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:40:00",
-    "format_raw": "(數位‧英文版)（口碑場）袒裎相見",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0478cc591884",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧英文版)（口碑場）袒裎相見",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "0478cc591884",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T13:40:00",
     "format_raw": "(數位‧英文版)（口碑場）袒裎相見",
     "language": "英文版",
@@ -2836,586 +2316,6 @@
     "format_raw": "(數位‧英文版)（口碑場）袒裎相見",
     "language": "英文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T10:50:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:45:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T15:25:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T16:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T18:20:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:35:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T21:15:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T22:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T15:20:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T20:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T13:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T16:35:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T19:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T22:25:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T21:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T13:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T15:20:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T16:35:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T19:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T20:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T22:25:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T10:50:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:45:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T14:45:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T16:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T17:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:35:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T20:35:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T22:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T15:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T18:25:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T21:20:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T10:50:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T13:50:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T16:50:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T19:45:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T22:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T15:15:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T18:10:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T21:10:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T16:25:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T19:20:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T22:15:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T13:50:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T16:45:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T19:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T15:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T20:35:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T10:50:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T13:45:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T16:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T19:35:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T21:40:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ba8b8dfd2b42",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T22:30:00",
-    "format_raw": "(數位‧英文版)飢餓遊戲：黎明收割",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -5162,156 +4062,6 @@
   {
     "film_id": "537472b4b77e",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:50:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T18:30:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T14:35:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T20:00:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T14:40:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T18:20:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T15:35:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T21:00:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T22:50:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T18:25:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T12:40:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T16:20:00",
-    "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "537472b4b77e",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T13:50:00",
     "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
     "language": "日文版",
@@ -5756,326 +4506,6 @@
     "format_raw": "(數位‧日文版)名偵探柯南 第30號殺人事件",
     "language": "日文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T15:15:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:50:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T22:20:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T14:10:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T22:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T17:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T16:30:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T21:30:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T16:30:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:30:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T10:30:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T15:10:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T19:20:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T21:50:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T16:30:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T22:30:00",
-    "format_raw": "(ATMOS‧數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T15:50:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T18:20:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T20:50:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T15:05:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T19:10:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cf2735859d4b",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T22:50:00",
-    "format_raw": "(數位‧日文版)哥吉拉-0.0",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -7042,96 +5472,6 @@
   {
     "film_id": "add67f60aecb",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T15:40:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T20:20:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T18:40:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T10:20:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T19:45:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T16:40:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T21:50:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T10:30:00",
-    "format_raw": "(數位‧中文版)我們不是陌生人",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "add67f60aecb",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T15:40:00",
     "format_raw": "(數位‧中文版)我們不是陌生人",
     "language": "中文版",
@@ -7402,26 +5742,6 @@
   {
     "film_id": "e0813a8b1d06",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T16:35:00",
-    "format_raw": "(數位‧英文版)比爾艾文斯三重奏變",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "e0813a8b1d06",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T22:25:00",
-    "format_raw": "(數位‧英文版)比爾艾文斯三重奏變",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "e0813a8b1d06",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T16:35:00",
     "format_raw": "(數位‧英文版)比爾艾文斯三重奏變",
     "language": "英文版",
@@ -7482,26 +5802,6 @@
   {
     "film_id": "fadca19c1761",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T10:50:00",
-    "format_raw": "(數位‧英文版)麥可傑克森：流行樂之王",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "fadca19c1761",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T17:00:00",
-    "format_raw": "(數位‧英文版)麥可傑克森：流行樂之王",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "fadca19c1761",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T10:50:00",
     "format_raw": "(數位‧英文版)麥可傑克森：流行樂之王",
     "language": "英文版",
@@ -7556,286 +5856,6 @@
     "format_raw": "(數位‧英文版)麥可傑克森：流行樂之王",
     "language": "英文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T12:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T18:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:50:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T15:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T19:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T21:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T15:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T19:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T21:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T15:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T12:50:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T16:30:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T20:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T22:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T15:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T19:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T21:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T14:30:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T18:10:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T20:00:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "2571c1aee3ed",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T21:50:00",
-    "format_raw": "(數位‧中文版)晚窒息",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -8682,46 +6702,6 @@
   {
     "film_id": "26fd12273579",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T12:20:00",
-    "format_raw": "(數位‧日文版)綻放的巴黎之星",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "26fd12273579",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T18:30:00",
-    "format_raw": "(數位‧日文版)綻放的巴黎之星",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "26fd12273579",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T12:45:00",
-    "format_raw": "(數位‧日文版)綻放的巴黎之星",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "26fd12273579",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T16:45:00",
-    "format_raw": "(數位‧日文版)綻放的巴黎之星",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "26fd12273579",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T12:20:00",
     "format_raw": "(數位‧日文版)綻放的巴黎之星",
     "language": "日文版",
@@ -8836,66 +6816,6 @@
     "format_raw": "(數位‧日文版)綻放的巴黎之星",
     "language": "日文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "76913f17f611",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T12:45:00",
-    "format_raw": "(數位‧英文版)屍蹤拼圖",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "76913f17f611",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T17:45:00",
-    "format_raw": "(數位‧英文版)屍蹤拼圖",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "76913f17f611",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T17:00:00",
-    "format_raw": "(數位‧英文版)屍蹤拼圖",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "76913f17f611",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T17:00:00",
-    "format_raw": "(數位‧英文版)屍蹤拼圖",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "76913f17f611",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T17:00:00",
-    "format_raw": "(數位‧英文版)屍蹤拼圖",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "76913f17f611",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T22:50:00",
-    "format_raw": "(數位‧英文版)屍蹤拼圖",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -9076,106 +6996,6 @@
     "format_raw": "(數位‧英文版)屍蹤拼圖",
     "language": "英文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T14:40:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T20:50:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T16:40:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T21:30:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T16:20:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:30:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T15:20:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T14:20:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cb1aff2042a6",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T19:30:00",
-    "format_raw": "(數位‧日文版)神隱少女",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -9476,336 +7296,6 @@
     "format_raw": "(數位‧日文版)神隱少女",
     "language": "日文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:30:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T14:05:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T16:40:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:15:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T21:50:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T13:50:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T16:25:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T21:35:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T13:50:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T16:25:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T21:35:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T12:30:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T15:05:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T17:40:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T20:15:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T22:50:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T11:10:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T13:45:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T16:20:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T19:00:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T21:35:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T14:30:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T17:05:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T19:40:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T22:15:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T15:50:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T20:15:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T15:05:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T19:25:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1d3824f04261",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T22:00:00",
-    "format_raw": "(數位‧日文版)大搜查線N.E.W.",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -10802,26 +8292,6 @@
   {
     "film_id": "5aaa899fb7d2",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T15:50:00",
-    "format_raw": "(數位‧英文版)窗外有藍天 4K全新修復",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "5aaa899fb7d2",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T21:40:00",
-    "format_raw": "(數位‧英文版)窗外有藍天 4K全新修復",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "5aaa899fb7d2",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T15:50:00",
     "format_raw": "(數位‧英文版)窗外有藍天 4K全新修復",
     "language": "英文版",
@@ -10876,706 +8346,6 @@
     "format_raw": "(數位‧英文版)窗外有藍天 4K全新修復",
     "language": "英文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T14:00:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T16:05:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T18:10:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T20:15:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T10:50:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:00:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T15:05:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T17:10:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T21:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T14:10:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T18:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T15:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T17:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T19:35:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T21:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T10:30:00",
-    "format_raw": "(數位‧英文版)歡迎光臨魔法秘境",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T12:40:00",
-    "format_raw": "(數位‧英文版)歡迎光臨魔法秘境",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T14:50:00",
-    "format_raw": "(數位‧英文版)歡迎光臨魔法秘境",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T19:30:00",
-    "format_raw": "(數位‧英文版)歡迎光臨魔法秘境",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T16:50:00",
-    "format_raw": "(數位‧英文版)歡迎光臨魔法秘境",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T14:10:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T18:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T15:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T17:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T19:35:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T21:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T10:50:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:00:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T15:05:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T17:10:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:15:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T11:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T15:35:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T17:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:45:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:50:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T10:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T12:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T14:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T16:35:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T18:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T13:15:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T17:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T20:45:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T14:10:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T18:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T15:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T17:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T19:35:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T21:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T14:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T16:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T18:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T15:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T17:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T19:35:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T10:20:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T14:30:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T18:40:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T12:25:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T16:35:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "8652a357ee33",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T20:45:00",
-    "format_raw": "(數位‧中文版)歡迎光臨魔法秘境",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -13682,16 +10452,6 @@
   {
     "film_id": "afd25fdc435b",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T19:15:00",
-    "format_raw": "(數位‧粵語版)善男信女",
-    "language": null,
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "afd25fdc435b",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T19:15:00",
     "format_raw": "(數位‧粵語版)善男信女",
     "language": null,
@@ -13716,86 +10476,6 @@
     "format_raw": "(數位‧粵語版)善男信女",
     "language": null,
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T15:15:00",
-    "format_raw": "(數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T21:35:00",
-    "format_raw": "(數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T20:30:00",
-    "format_raw": "(數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T20:30:00",
-    "format_raw": "(數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T19:20:00",
-    "format_raw": "(金鑽貴賓廳‧數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T13:20:00",
-    "format_raw": "(數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T16:15:00",
-    "format_raw": "(數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T20:35:00",
-    "format_raw": "(數位‧英文版)紙老虎",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -14042,56 +10722,6 @@
   {
     "film_id": "508f387a8e7b",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧日文版)皎潔深宵之月",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "508f387a8e7b",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T18:20:00",
-    "format_raw": "(數位‧日文版)皎潔深宵之月",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "508f387a8e7b",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T18:20:00",
-    "format_raw": "(數位‧日文版)皎潔深宵之月",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "508f387a8e7b",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T11:40:00",
-    "format_raw": "(數位‧日文版)皎潔深宵之月",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "508f387a8e7b",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T22:05:00",
-    "format_raw": "(數位‧日文版)皎潔深宵之月",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "508f387a8e7b",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T11:00:00",
     "format_raw": "(數位‧日文版)皎潔深宵之月",
     "language": "日文版",
@@ -14242,16 +10872,6 @@
   {
     "film_id": "ec0058ece279",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T20:15:00",
-    "format_raw": "(數位‧粵語版)第四幕",
-    "language": null,
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "ec0058ece279",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T20:15:00",
     "format_raw": "(數位‧粵語版)第四幕",
     "language": null,
@@ -14276,86 +10896,6 @@
     "format_raw": "(數位‧粵語版)第四幕",
     "language": null,
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:00:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T18:25:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T11:10:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T17:40:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T13:40:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T20:30:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "33db484670f8",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T17:35:00",
-    "format_raw": "(數位‧日文版)劇場版 來自深淵：覺醒的神祕",
-    "language": "日文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -14602,46 +11142,6 @@
   {
     "film_id": "d53698b6ec94",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:30:00",
-    "format_raw": "(數位‧中文版)重返巔峰北壁",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "d53698b6ec94",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T18:30:00",
-    "format_raw": "(數位‧中文版)重返巔峰北壁",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "d53698b6ec94",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T20:20:00",
-    "format_raw": "(數位‧中文版)重返巔峰北壁",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "d53698b6ec94",
-    "cinema_id": "ambassador-84b87b82-b936-4a39-b91f-e88328d33b4e",
-    "datetime_start": "2026-11-30T12:40:00",
-    "format_raw": "(數位‧中文版)重返巔峰北壁",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "d53698b6ec94",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T13:30:00",
     "format_raw": "(數位‧中文版)重返巔峰北壁",
     "language": "中文版",
@@ -14726,46 +11226,6 @@
     "format_raw": "(數位‧中文版)重返巔峰北壁",
     "language": "中文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=84b87b82-b936-4a39-b91f-e88328d33b4e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T14:45:00",
-    "format_raw": "(數位‧西班牙語版)黑球",
-    "language": null,
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T21:30:00",
-    "format_raw": "(數位‧西班牙語版)黑球",
-    "language": null,
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T20:45:00",
-    "format_raw": "(數位‧西班牙語版)黑球",
-    "language": null,
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T21:30:00",
-    "format_raw": "(數位‧西班牙語版)黑球",
-    "language": null,
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -14886,66 +11346,6 @@
     "format_raw": "(數位‧西班牙語版)黑球",
     "language": null,
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "074ef29ad927",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧英文版)搶銀行先修班",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "074ef29ad927",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T22:40:00",
-    "format_raw": "(數位‧英文版)搶銀行先修班",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "074ef29ad927",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T22:40:00",
-    "format_raw": "(數位‧英文版)搶銀行先修班",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "074ef29ad927",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T17:00:00",
-    "format_raw": "(金鑽貴賓廳‧數位‧英文版)搶銀行先修班",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "074ef29ad927",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T22:35:00",
-    "format_raw": "(數位‧英文版)搶銀行先修班",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "074ef29ad927",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T10:20:00",
-    "format_raw": "(數位‧英文版)搶銀行先修班",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -15132,16 +11532,6 @@
   {
     "film_id": "1041fa7c3824",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:00:00",
-    "format_raw": "(數位‧中文版)黑潮",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "1041fa7c3824",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T11:00:00",
     "format_raw": "(數位‧中文版)黑潮",
     "language": "中文版",
@@ -15166,86 +11556,6 @@
     "format_raw": "(數位‧中文版)黑潮",
     "language": "中文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T22:00:00",
-    "format_raw": "(數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0",
-    "datetime_start": "2026-11-30T16:15:00",
-    "format_raw": "(數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad",
-    "datetime_start": "2026-11-30T16:15:00",
-    "format_raw": "(數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=1e42d235-c3cf-4f75-a382-af60f67a4aad&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T14:50:00",
-    "format_raw": "(金鑽貴賓廳‧數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-8fda9934-73d4-4c14-b1c4-386c2b81045c",
-    "datetime_start": "2026-11-30T13:00:00",
-    "format_raw": "(數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=8fda9934-73d4-4c14-b1c4-386c2b81045c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c",
-    "datetime_start": "2026-11-30T17:00:00",
-    "format_raw": "(數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=f760950a-94b6-4e04-9573-831ed7283c5c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c",
-    "datetime_start": "2026-11-30T18:05:00",
-    "format_raw": "(數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=ec07626b-b382-474e-be39-ad45eac5cd1c&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "6a724fb32c14",
-    "cinema_id": "ambassador-41aae717-4464-49f4-ac26-fec2d16acbd6",
-    "datetime_start": "2026-11-30T10:40:00",
-    "format_raw": "(數位‧英文版)聖誕驚奇夜",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=41aae717-4464-49f4-ac26-fec2d16acbd6&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -15502,36 +11812,6 @@
   {
     "film_id": "b46a151b4c24",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:00:00",
-    "format_raw": "(數位‧英文版)與達賴喇嘛談心：尋找幸福的智慧",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T17:40:00",
-    "format_raw": "(數位‧英文版)與達賴喇嘛談心：尋找幸福的智慧",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T13:00:00",
-    "format_raw": "(數位‧英文版)與達賴喇嘛談心：尋找幸福的智慧",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "b46a151b4c24",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T13:00:00",
     "format_raw": "(數位‧英文版)與達賴喇嘛談心：尋找幸福的智慧",
     "language": "英文版",
@@ -15622,26 +11902,6 @@
   {
     "film_id": "5ab280726dfd",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:15:00",
-    "format_raw": "(數位‧中文版)世紀初戀 楊麗花",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "5ab280726dfd",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T16:25:00",
-    "format_raw": "(數位‧中文版)世紀初戀 楊麗花",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "5ab280726dfd",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T13:15:00",
     "format_raw": "(數位‧中文版)世紀初戀 楊麗花",
     "language": "中文版",
@@ -15702,16 +11962,6 @@
   {
     "film_id": "f89dc85a021a",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:10:00",
-    "format_raw": "(數位‧中文版)讓子彈飛.",
-    "language": "中文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "f89dc85a021a",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T11:10:00",
     "format_raw": "(數位‧中文版)讓子彈飛.",
     "language": "中文版",
@@ -15736,16 +11986,6 @@
     "format_raw": "(數位‧中文版)讓子彈飛.",
     "language": "中文版",
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "d62a3d135985",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T22:20:00",
-    "format_raw": "(數位‧英文版)屍控片場性愛死",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -15782,16 +12022,6 @@
   {
     "film_id": "efa5738201ed",
     "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T13:15:00",
-    "format_raw": "(數位‧波蘭語版)蕭邦！蕭邦！",
-    "language": null,
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "efa5738201ed",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
     "datetime_start": "2026-12-01T13:15:00",
     "format_raw": "(數位‧波蘭語版)蕭邦！蕭邦！",
     "language": null,
@@ -15816,26 +12046,6 @@
     "format_raw": "(數位‧波蘭語版)蕭邦！蕭邦！",
     "language": null,
     "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cea22efb829d",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T17:25:00",
-    "format_raw": "(數位‧英文版)泥面人",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "cea22efb829d",
-    "cinema_id": "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9",
-    "datetime_start": "2026-11-30T21:50:00",
-    "format_raw": "(數位‧英文版)泥面人",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=3301d822-b385-4aa8-a9eb-aa59d58e95c9&DT=2026/11/30",
     "booking_platform": "self",
     "source": "ambassador.com.tw"
   },
@@ -15920,56 +12130,6 @@
     "source": "ambassador.com.tw"
   },
   {
-    "film_id": "756ea6d55545",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-11-30T11:20:00",
-    "format_raw": "(數位‧英文版)挖掘者",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/11/30",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "756ea6d55545",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-12-01T11:20:00",
-    "format_raw": "(數位‧英文版)挖掘者",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/01",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "756ea6d55545",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-12-02T10:50:00",
-    "format_raw": "(數位‧英文版)挖掘者",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/02",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "756ea6d55545",
-    "cinema_id": "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e",
-    "datetime_start": "2026-12-03T11:20:00",
-    "format_raw": "(數位‧英文版)挖掘者",
-    "language": "英文版",
-    "booking_url": "https://www.ambassador.com.tw/home/Showtime?ID=453b2966-f7c2-44a9-b2eb-687493855d0e&DT=2026/12/03",
-    "booking_platform": "self",
-    "source": "ambassador.com.tw"
-  },
-  {
-    "film_id": "5ab280726dfd",
-    "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T12:30:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
     "film_id": "5ab280726dfd",
     "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-03T12:30:00",
@@ -16002,16 +12162,6 @@
   {
     "film_id": "c867b35a9236",
     "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T15:15:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "c867b35a9236",
-    "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-01T16:35:00",
     "format_raw": null,
     "language": null,
@@ -16033,16 +12183,6 @@
     "film_id": "c867b35a9236",
     "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-03T15:15:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "afd25fdc435b",
-    "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T18:50:00",
     "format_raw": null,
     "language": null,
     "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
@@ -16102,26 +12242,6 @@
   {
     "film_id": "57a7b8a379a8",
     "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T12:30:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T20:30:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "57a7b8a379a8",
-    "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-01T18:10:00",
     "format_raw": null,
     "language": null,
@@ -16172,16 +12292,6 @@
   {
     "film_id": "3e4a40093752",
     "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T16:50:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "3e4a40093752",
-    "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-01T20:50:00",
     "format_raw": null,
     "language": null,
@@ -16212,37 +12322,7 @@
   {
     "film_id": "508f387a8e7b",
     "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T10:30:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "508f387a8e7b",
-    "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-02T10:30:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "ada4b7c71e4f",
-    "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T10:30:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "ada4b7c71e4f",
-    "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T18:50:00",
     "format_raw": null,
     "language": null,
     "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
@@ -16312,16 +12392,6 @@
   {
     "film_id": "f460095223bf",
     "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T14:20:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "f460095223bf",
-    "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-01T14:20:00",
     "format_raw": null,
     "language": null,
@@ -16352,16 +12422,6 @@
   {
     "film_id": "02498c409309",
     "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T16:20:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "02498c409309",
-    "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-01T16:20:00",
     "format_raw": null,
     "language": null,
@@ -16383,16 +12443,6 @@
     "film_id": "02498c409309",
     "cinema_id": "wonderful-taipei",
     "datetime_start": "2026-12-03T16:20:00",
-    "format_raw": null,
-    "language": null,
-    "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
-    "booking_platform": "ezding",
-    "source": "wonderful.movie.com.tw"
-  },
-  {
-    "film_id": "fadca19c1761",
-    "cinema_id": "wonderful-taipei",
-    "datetime_start": "2026-11-30T20:50:00",
     "format_raw": null,
     "language": null,
     "booking_url": "https://www.ezding.com.tw/cinemabooking?cinemaid=f644412efbb811e58858f2128151146f",
@@ -16668,5 +12718,365 @@
     "booking_url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1ILEDRB",
     "booking_platform": "ticket.com.tw",
     "source": "kfa.kcg.gov.tw"
+  },
+  {
+    "film_id": "67b352b58d94",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-13T14:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118527737144913921",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "67b352b58d94",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-25T14:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118527737144913921",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "4e36af7db210",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-05T14:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118258383623569409",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "4e36af7db210",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-20T13:10:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118258383623569409",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "4e36af7db210",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-27T14:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118258383623569409",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "b0d972dcde46",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-06T16:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118256645331230721",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "b0d972dcde46",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-13T19:10:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118256645331230721",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "b0d972dcde46",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-20T18:40:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118256645331230721",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "b0d972dcde46",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-27T16:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2118256645331230721",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "64584f76cdd0",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-13T19:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117895833161396225",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "64584f76cdd0",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-25T16:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117895833161396225",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "ce263ae5ee7e",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-20T18:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117895203876745216",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "ce263ae5ee7e",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-25T12:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117895203876745216",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "1fc4bfcc9107",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-13T16:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117894607019282432",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "1fc4bfcc9107",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-25T19:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117894607019282432",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "f4765bf99d7c",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-19T14:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117894084849917953",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "f4765bf99d7c",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-27T16:40:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117894084849917953",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "fa59cbb078b3",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-05T15:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117893337936138241",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "fa59cbb078b3",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-27T19:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117893337936138241",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "e0c1d0625e5e",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-12T15:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117892780340785153",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "e0c1d0625e5e",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-20T14:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117892780340785153",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "5fa934c2620b",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-12T13:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117891964272730113",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "5fa934c2620b",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-20T16:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117891964272730113",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "45e91e98628a",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-06T15:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117891471277535232",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "45e91e98628a",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-19T19:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117891471277535232",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "0fbf87ab4263",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-05T13:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117890975134212097",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "0fbf87ab4263",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-13T13:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117890975134212097",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "9f4962142f4b",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-06T13:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117890317028405249",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "9f4962142f4b",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-19T16:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117890317028405249",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "ee70cf2cf0fc",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-20T15:40:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117534798683541505",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "ee70cf2cf0fc",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-26T19:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117534798683541505",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "86268421c44f",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-06T18:20:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117533644434681857",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "86268421c44f",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-26T14:50:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117533644434681857",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "188e4a01264d",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-12T18:30:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117523089885466625",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "188e4a01264d",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2026-12-27T14:00:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2117523089885466625",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
+  },
+  {
+    "film_id": "d1d5f4e0416f",
+    "cinema_id": "tfai-xinzhuang",
+    "datetime_start": "2027-01-30T18:45:00",
+    "format_raw": null,
+    "language": null,
+    "booking_url": "https://www.opentix.life/program/2119991593554890753",
+    "booking_platform": "opentix",
+    "source": "cloud.culture.tw"
   }
 ]

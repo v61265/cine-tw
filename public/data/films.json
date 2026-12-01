@@ -1,17 +1,4 @@
 {
-  "b46a151b4c24": {
-    "normalized_title": "與達賴喇嘛談心:尋找幸福的智慧",
-    "raw_titles": [
-      "與達賴喇嘛談心：尋找幸福的智慧"
-    ],
-    "sources": [
-      "spot.org.tw",
-      "ambassador.com.tw"
-    ],
-    "director": "芭芭拉米勒 Barbara Miller菲力浦德拉奎斯 Philip Delaquis",
-    "original_title": "Wisdom of Happiness:A Heart-to-Heart with the Dalai Lama",
-    "year": 2024
-  },
   "57a7b8a379a8": {
     "normalized_title": "黑球",
     "raw_titles": [
@@ -50,6 +37,18 @@
     "director": "宮﨑駿 Hayao Miyazaki",
     "original_title": "Spirited Away",
     "year": 2001
+  },
+  "1ee74e15887b": {
+    "normalized_title": "當風吹來奈義町",
+    "raw_titles": [
+      "當風吹來奈義町"
+    ],
+    "sources": [
+      "spot.org.tw"
+    ],
+    "director": "深田晃司 FUKADA Koji",
+    "original_title": "Nagi Notes",
+    "year": 2026
   },
   "ada4b7c71e4f": {
     "normalized_title": "盧丹的惡魔",
@@ -388,6 +387,19 @@
     "original_title": null,
     "year": 2026
   },
+  "b46a151b4c24": {
+    "normalized_title": "與達賴喇嘛談心:尋找幸福的智慧",
+    "raw_titles": [
+      "與達賴喇嘛談心：尋找幸福的智慧"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Philip Delaquis",
+    "original_title": null,
+    "year": 2024,
+    "tmdb_id": 1340449
+  },
   "5ab280726dfd": {
     "normalized_title": "世紀初戀 楊麗花",
     "raw_titles": [
@@ -452,19 +464,6 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1400940
-  },
-  "756ea6d55545": {
-    "normalized_title": "挖掘者",
-    "raw_titles": [
-      "挖掘者"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "阿利安卓·崗札雷·伊納利圖",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1248832
   },
   "c867b35a9236": {
     "normalized_title": "與達賴喇嘛談心:尋找幸福的智",
@@ -609,5 +608,221 @@
     "director": "今敏 KON Satoshi",
     "original_title": null,
     "year": 2003
+  },
+  "67b352b58d94": {
+    "normalized_title": "快樂腳",
+    "raw_titles": [
+      "快樂腳"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "喬治·米勒",
+    "original_title": null,
+    "year": 2006,
+    "tmdb_id": 9836
+  },
+  "4e36af7db210": {
+    "normalized_title": "喵的奇幻漂流",
+    "raw_titles": [
+      "喵的奇幻漂流"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "金茲斯·巴洛迪斯",
+    "original_title": null,
+    "year": 2024,
+    "tmdb_id": 823219
+  },
+  "b0d972dcde46": {
+    "normalized_title": "徵婚啟事",
+    "raw_titles": [
+      "徵婚啟事（數位修復版）"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "陳國富",
+    "original_title": null,
+    "year": 1998,
+    "tmdb_id": 77825
+  },
+  "64584f76cdd0": {
+    "normalized_title": "異星入境",
+    "raw_titles": [
+      "異星入境"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "丹尼·維勒納夫",
+    "original_title": null,
+    "year": 2016,
+    "tmdb_id": 329865
+  },
+  "ce263ae5ee7e": {
+    "normalized_title": "接觸未來",
+    "raw_titles": [
+      "接觸未來"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "羅勃·辛密克斯",
+    "original_title": null,
+    "year": 1997,
+    "tmdb_id": 686
+  },
+  "1fc4bfcc9107": {
+    "normalized_title": "第三類接觸",
+    "raw_titles": [
+      "第三類接觸"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "史蒂芬·史匹柏",
+    "original_title": null,
+    "year": 1977,
+    "tmdb_id": 840
+  },
+  "f4765bf99d7c": {
+    "normalized_title": "蚵女",
+    "raw_titles": [
+      "蚵女"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Li Chia",
+    "original_title": null,
+    "year": 1963,
+    "tmdb_id": 262490
+  },
+  "fa59cbb078b3": {
+    "normalized_title": "海浦春潮",
+    "raw_titles": [
+      "海浦春潮"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Li Chia",
+    "original_title": null,
+    "year": 1960,
+    "tmdb_id": 1828148
+  },
+  "e0c1d0625e5e": {
+    "normalized_title": "禁海黑珍珠",
+    "raw_titles": [
+      "禁海黑珍珠"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "5fa934c2620b": {
+    "normalized_title": "女真珠王",
+    "raw_titles": [
+      "女真珠王"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "志村敏夫",
+    "original_title": null,
+    "year": 1956,
+    "tmdb_id": 173558
+  },
+  "45e91e98628a": {
+    "normalized_title": "男人之禁地",
+    "raw_titles": [
+      "男人之禁地"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "0fbf87ab4263": {
+    "normalized_title": "安納塔漢奇譚",
+    "raw_titles": [
+      "安納塔漢奇譚"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "9f4962142f4b": {
+    "normalized_title": "女與男",
+    "raw_titles": [
+      "女與男"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "蔡繼光",
+    "original_title": null,
+    "year": 1983,
+    "tmdb_id": 186940
+  },
+  "ee70cf2cf0fc": {
+    "normalized_title": "殘菊物語",
+    "raw_titles": [
+      "殘菊物語"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "溝口健二",
+    "original_title": null,
+    "year": 1939,
+    "tmdb_id": 46069
+  },
+  "86268421c44f": {
+    "normalized_title": "國寶",
+    "raw_titles": [
+      "國寶"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Jon Turteltaub",
+    "original_title": null,
+    "year": 2004,
+    "tmdb_id": 2059
+  },
+  "188e4a01264d": {
+    "normalized_title": "慾海奇花",
+    "raw_titles": [
+      "慾海奇花"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "d1d5f4e0416f": {
+    "normalized_title": "近乎正常 - 英國音樂劇現場",
+    "raw_titles": [
+      "近乎正常 - 英國音樂劇現場"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
   }
 }
