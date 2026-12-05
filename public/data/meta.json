@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-04T11:09:49.212201+00:00",
+  "generated_at": "2026-12-05T03:37:44.173804+00:00",
   "sources": {
     "spot.org.tw": {
-      "scraped_at": "2026-12-04T10:57:31.535366+00:00",
+      "scraped_at": "2026-12-05T03:26:13.216092+00:00",
       "screening_count": 28
     },
     "ambassador.com.tw": {
-      "scraped_at": "2026-12-04T11:09:05.864829+00:00",
-      "screening_count": 2891
+      "scraped_at": "2026-12-05T03:37:06.222615+00:00",
+      "screening_count": 2482
     },
     "wonderful.movie.com.tw": {
-      "scraped_at": "2026-12-04T11:09:28.682859+00:00",
-      "screening_count": 82
+      "scraped_at": "2026-12-05T03:37:26.489747+00:00",
+      "screening_count": 72
     },
     "kfa.kcg.gov.tw": {
-      "scraped_at": "2026-12-04T11:09:46.993370+00:00",
+      "scraped_at": "2026-12-05T03:37:42.435722+00:00",
       "screening_count": 24
     },
     "cloud.culture.tw": {
-      "scraped_at": "2026-12-04T11:09:49.122258+00:00",
+      "scraped_at": "2026-12-05T03:37:44.110642+00:00",
       "screening_count": 37
     }
   }
