@@ -52,20 +52,6 @@
     "original_title": "Nagi Notes",
     "year": 2026
   },
-  "3e4a40093752": {
-    "normalized_title": "紙老虎",
-    "raw_titles": [
-      "（加開特別場）紙老虎",
-      "紙老虎"
-    ],
-    "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "詹姆士葛雷 James Gray",
-    "original_title": null,
-    "year": 2026
-  },
   "da9bd491d88a": {
     "normalized_title": "高寮大劫",
     "raw_titles": [
@@ -143,6 +129,19 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1381071
+  },
+  "b875ffa37006": {
+    "normalized_title": "聽鯨魚在唱歌",
+    "raw_titles": [
+      "（搶先場）聽鯨魚在唱歌"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Valentin Paoli",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1364275
   },
   "24cb1ba6d135": {
     "normalized_title": "哥吉拉-0.0 黑白版",
@@ -299,20 +298,6 @@
     "year": 2026,
     "tmdb_id": 1378791
   },
-  "2571c1aee3ed": {
-    "normalized_title": "晚窒息",
-    "raw_titles": [
-      "（QA場）晚窒息",
-      "晚窒息"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "詹家維",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1433055
-  },
   "fadca19c1761": {
     "normalized_title": "麥可傑克森:流行樂之王",
     "raw_titles": [
@@ -326,6 +311,19 @@
     "director": "桑妮雅・安德森",
     "original_title": null,
     "year": 2026
+  },
+  "2571c1aee3ed": {
+    "normalized_title": "晚窒息",
+    "raw_titles": [
+      "晚窒息"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "詹家維",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1433055
   },
   "1d3824f04261": {
     "normalized_title": "大搜查線N.E.W.",
@@ -378,6 +376,19 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1300968
+  },
+  "3e4a40093752": {
+    "normalized_title": "紙老虎",
+    "raw_titles": [
+      "紙老虎"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "詹姆士葛雷 James Gray",
+    "original_title": null,
+    "year": 2026
   },
   "ec0058ece279": {
     "normalized_title": "第四幕",
