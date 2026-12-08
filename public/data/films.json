@@ -1,30 +1,4 @@
 {
-  "57a7b8a379a8": {
-    "normalized_title": "黑球",
-    "raw_titles": [
-      "黑球"
-    ],
-    "sources": [
-      "spot.org.tw",
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "哈維爾安布羅西 Javier Ambrossi",
-    "original_title": "La bola negra",
-    "year": 2026
-  },
-  "8916e0d5c21c": {
-    "normalized_title": "窗外有藍天",
-    "raw_titles": [
-      "窗外有藍天"
-    ],
-    "sources": [
-      "spot.org.tw"
-    ],
-    "director": "詹姆士艾佛利 James Ivory",
-    "original_title": "A Room With A View",
-    "year": 1986
-  },
   "cb1aff2042a6": {
     "normalized_title": "神隱少女",
     "raw_titles": [
@@ -51,6 +25,30 @@
     "director": "深田晃司 FUKADA Koji",
     "original_title": "Nagi Notes",
     "year": 2026
+  },
+  "257434387dc3": {
+    "normalized_title": "燕尾蝶 4K全新修復版",
+    "raw_titles": [
+      "燕尾蝶 4K全新修復版"
+    ],
+    "sources": [
+      "spot.org.tw"
+    ],
+    "director": "岩井俊二 IWAI Shunji",
+    "original_title": "Swallowtail Butterfly",
+    "year": 1996
+  },
+  "cc78174f4292": {
+    "normalized_title": "南國再見,南國 4K數位修復版",
+    "raw_titles": [
+      "南國再見，南國 4K數位修復版"
+    ],
+    "sources": [
+      "spot.org.tw"
+    ],
+    "director": "侯孝賢 HOU Hsiao-Hsien",
+    "original_title": "Goodbye South, Goodbye",
+    "year": 1996
   },
   "da9bd491d88a": {
     "normalized_title": "高寮大劫",
@@ -427,6 +425,19 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1754766
+  },
+  "57a7b8a379a8": {
+    "normalized_title": "黑球",
+    "raw_titles": [
+      "黑球"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "哈維爾．安布羅西 Javier Ambrossi 哈維爾．卡爾沃 Javier Calvo",
+    "original_title": null,
+    "year": 2026
   },
   "1041fa7c3824": {
     "normalized_title": "黑潮",
