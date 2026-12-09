@@ -50,6 +50,45 @@
     "original_title": "Goodbye South, Goodbye",
     "year": 1996
   },
+  "52c7659232b8": {
+    "normalized_title": "沙丘:第三部",
+    "raw_titles": [
+      "沙丘：第三部"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "丹尼·維勒納夫",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1170608
+  },
+  "24cb1ba6d135": {
+    "normalized_title": "哥吉拉-0.0 黑白版",
+    "raw_titles": [
+      "哥吉拉-0.0 黑白版"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "3e4a40093752": {
+    "normalized_title": "紙老虎",
+    "raw_titles": [
+      "（加開特別場）紙老虎",
+      "紙老虎"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "詹姆士葛雷 James Gray",
+    "original_title": null,
+    "year": 2026
+  },
   "da9bd491d88a": {
     "normalized_title": "高寮大劫",
     "raw_titles": [
@@ -76,32 +115,6 @@
     "original_title": null,
     "year": 2026
   },
-  "ea33eac27708": {
-    "normalized_title": "我就是洛基",
-    "raw_titles": [
-      "我就是洛基"
-    ],
-    "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "彼得法拉利 Peter Farrelly",
-    "original_title": null,
-    "year": 2026
-  },
-  "4d3244ef0a32": {
-    "normalized_title": "戴帽子的貓",
-    "raw_titles": [
-      "戴帽子的貓"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Erica Rivinoja",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1117898
-  },
   "ada4b7c71e4f": {
     "normalized_title": "盧丹的惡魔",
     "raw_titles": [
@@ -114,6 +127,19 @@
     "director": "肯羅素",
     "original_title": null,
     "year": 2026
+  },
+  "ba8b8dfd2b42": {
+    "normalized_title": "飢餓遊戲:黎明收割",
+    "raw_titles": [
+      "飢餓遊戲：黎明收割"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "弗朗西斯·勞倫斯",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1300968
   },
   "cf2735859d4b": {
     "normalized_title": "哥吉拉-0.0",
@@ -128,6 +154,32 @@
     "year": 2026,
     "tmdb_id": 1381071
   },
+  "7cd28c6c79ad": {
+    "normalized_title": "暴雪",
+    "raw_titles": [
+      "暴雪"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "洪宜廷    朴宣宇",
+    "original_title": null,
+    "year": 2026
+  },
+  "190e02ed5aee": {
+    "normalized_title": "南國再見,南國.",
+    "raw_titles": [
+      "南國再見，南國."
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "侯孝賢",
+    "original_title": null,
+    "year": 1998,
+    "tmdb_id": 88811
+  },
   "b875ffa37006": {
     "normalized_title": "聽鯨魚在唱歌",
     "raw_titles": [
@@ -141,10 +193,36 @@
     "year": 2026,
     "tmdb_id": 1364275
   },
-  "24cb1ba6d135": {
-    "normalized_title": "哥吉拉-0.0 黑白版",
+  "04ae66b9fda0": {
+    "normalized_title": "M.I.S.S.I.O.N.歌劇般的潛入搜查官",
     "raw_titles": [
-      "哥吉拉-0.0 黑白版"
+      "M.I.S.S.I.O.N.歌劇般的潛入搜查官"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "後藤庸介",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1769717
+  },
+  "4a4cfac7b49c": {
+    "normalized_title": "屍變終夜",
+    "raw_titles": [
+      "屍變終夜"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "David Moreau",
+    "original_title": null,
+    "year": 2024,
+    "tmdb_id": 1262983
+  },
+  "c580d12110b8": {
+    "normalized_title": "燕尾蝶 4K全新修復",
+    "raw_titles": [
+      "燕尾蝶 4K全新修復"
     ],
     "sources": [
       "ambassador.com.tw"
@@ -152,6 +230,19 @@
     "director": null,
     "original_title": null,
     "year": null
+  },
+  "6113c0b225f6": {
+    "normalized_title": "紐約古書店尋寶記",
+    "raw_titles": [
+      "紐約古書店尋寶記"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "D.W. Young",
+    "original_title": null,
+    "year": 2020,
+    "tmdb_id": 629704
   },
   "b9300316827a": {
     "normalized_title": "深淵之上",
@@ -178,6 +269,32 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1336116
+  },
+  "ea33eac27708": {
+    "normalized_title": "我就是洛基",
+    "raw_titles": [
+      "我就是洛基"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "彼得法拉利 Peter Farrelly",
+    "original_title": null,
+    "year": 2026
+  },
+  "4d3244ef0a32": {
+    "normalized_title": "戴帽子的貓",
+    "raw_titles": [
+      "戴帽子的貓"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Erica Rivinoja",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1117898
   },
   "127c5f64ec57": {
     "normalized_title": "暴戾夜2",
@@ -362,32 +479,6 @@
     "original_title": null,
     "year": 2026
   },
-  "ba8b8dfd2b42": {
-    "normalized_title": "飢餓遊戲:黎明收割",
-    "raw_titles": [
-      "飢餓遊戲：黎明收割"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "弗朗西斯·勞倫斯",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1300968
-  },
-  "3e4a40093752": {
-    "normalized_title": "紙老虎",
-    "raw_titles": [
-      "紙老虎"
-    ],
-    "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "詹姆士葛雷 James Gray",
-    "original_title": null,
-    "year": 2026
-  },
   "ec0058ece279": {
     "normalized_title": "第四幕",
     "raw_titles": [
@@ -536,6 +627,18 @@
       "wonderful.movie.com.tw"
     ],
     "director": "雀倫達比斯（Cherien Dabis）",
+    "original_title": null,
+    "year": 2026
+  },
+  "9507e041ce60": {
+    "normalized_title": "南國再見,南國 4K數位修復",
+    "raw_titles": [
+      "南國再見，南國 4K數位修復"
+    ],
+    "sources": [
+      "wonderful.movie.com.tw"
+    ],
+    "director": "侯孝賢",
     "original_title": null,
     "year": 2026
   },
