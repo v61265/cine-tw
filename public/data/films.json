@@ -93,16 +93,15 @@
   "3e4a40093752": {
     "normalized_title": "紙老虎",
     "raw_titles": [
-      "（加開特別場）紙老虎",
-      "紙老虎"
+      "（加開特別場）紙老虎"
     ],
     "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
+      "ambassador.com.tw"
     ],
-    "director": "詹姆士葛雷 James Gray",
+    "director": "James Gray",
     "original_title": null,
-    "year": 2026
+    "year": 2026,
+    "tmdb_id": 1381273
   },
   "da9bd491d88a": {
     "normalized_title": "高寮大劫",
@@ -337,19 +336,6 @@
     "year": 2026,
     "tmdb_id": 1317410
   },
-  "be459d5ed0a5": {
-    "normalized_title": "鬼的花嫁",
-    "raw_titles": [
-      "鬼的花嫁"
-    ],
-    "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "池田千尋",
-    "original_title": null,
-    "year": 2026
-  },
   "39607d00fb5b": {
     "normalized_title": "微笑之後:曾雅妮",
     "raw_titles": [
@@ -362,19 +348,6 @@
     "director": "陳惟揚",
     "original_title": null,
     "year": 2026
-  },
-  "3a5656f6585c": {
-    "normalized_title": "被消失的第58人:馬京達瑙大屠殺",
-    "raw_titles": [
-      "被消失的第58人：馬京達瑙大屠殺"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Carl Joseph E. Papa",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1391640
   },
   "742b2bd32b43": {
     "normalized_title": "你與花火與約定",
@@ -428,20 +401,6 @@
     "year": 2026,
     "tmdb_id": 1378791
   },
-  "fadca19c1761": {
-    "normalized_title": "麥可傑克森:流行樂之王",
-    "raw_titles": [
-      "麥可傑克森：流行樂之王",
-      "麥可傑克森:流行樂之王"
-    ],
-    "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "桑妮雅・安德森",
-    "original_title": null,
-    "year": 2026
-  },
   "2571c1aee3ed": {
     "normalized_title": "晚窒息",
     "raw_titles": [
@@ -454,19 +413,6 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1433055
-  },
-  "1d3824f04261": {
-    "normalized_title": "大搜查線N.E.W.",
-    "raw_titles": [
-      "大搜查線N.E.W."
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "本広克行",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1491083
   },
   "8652a357ee33": {
     "normalized_title": "歡迎光臨魔法秘境",
@@ -507,18 +453,6 @@
     "year": 2026,
     "tmdb_id": 1569664
   },
-  "33db484670f8": {
-    "normalized_title": "劇場版 來自深淵:覺醒的神祕",
-    "raw_titles": [
-      "劇場版 來自深淵：覺醒的神祕"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": null,
-    "original_title": null,
-    "year": null
-  },
   "d53698b6ec94": {
     "normalized_title": "重返巔峰北壁",
     "raw_titles": [
@@ -544,19 +478,6 @@
     "director": "哈維爾．安布羅西 Javier Ambrossi 哈維爾．卡爾沃 Javier Calvo",
     "original_title": null,
     "year": 2026
-  },
-  "1041fa7c3824": {
-    "normalized_title": "黑潮",
-    "raw_titles": [
-      "黑潮"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Kethsvin Chee",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1630206
   },
   "537472b4b77e": {
     "normalized_title": "名偵探柯南 第30號殺人事件",
@@ -596,15 +517,15 @@
     "original_title": null,
     "year": 2026
   },
-  "f460095223bf": {
-    "normalized_title": "窗外有藍天 4K全新數位修復",
+  "be459d5ed0a5": {
+    "normalized_title": "鬼的花嫁",
     "raw_titles": [
-      "窗外有藍天 4K全新數位修復"
+      "鬼的花嫁"
     ],
     "sources": [
       "wonderful.movie.com.tw"
     ],
-    "director": "詹姆士艾佛利 James Ivory",
+    "director": "池田千尋",
     "original_title": null,
     "year": 2026
   },
@@ -727,5 +648,221 @@
     "director": "今敏 KON Satoshi",
     "original_title": null,
     "year": 2003
+  },
+  "67b352b58d94": {
+    "normalized_title": "快樂腳",
+    "raw_titles": [
+      "快樂腳"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "喬治·米勒",
+    "original_title": null,
+    "year": 2006,
+    "tmdb_id": 9836
+  },
+  "4e36af7db210": {
+    "normalized_title": "喵的奇幻漂流",
+    "raw_titles": [
+      "喵的奇幻漂流"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "金茲斯·巴洛迪斯",
+    "original_title": null,
+    "year": 2024,
+    "tmdb_id": 823219
+  },
+  "b0d972dcde46": {
+    "normalized_title": "徵婚啟事",
+    "raw_titles": [
+      "徵婚啟事（數位修復版）"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "陳國富",
+    "original_title": null,
+    "year": 1998,
+    "tmdb_id": 77825
+  },
+  "64584f76cdd0": {
+    "normalized_title": "異星入境",
+    "raw_titles": [
+      "異星入境"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "丹尼·維勒納夫",
+    "original_title": null,
+    "year": 2016,
+    "tmdb_id": 329865
+  },
+  "ce263ae5ee7e": {
+    "normalized_title": "接觸未來",
+    "raw_titles": [
+      "接觸未來"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "羅勃·辛密克斯",
+    "original_title": null,
+    "year": 1997,
+    "tmdb_id": 686
+  },
+  "1fc4bfcc9107": {
+    "normalized_title": "第三類接觸",
+    "raw_titles": [
+      "第三類接觸"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "史蒂芬·史匹柏",
+    "original_title": null,
+    "year": 1977,
+    "tmdb_id": 840
+  },
+  "f4765bf99d7c": {
+    "normalized_title": "蚵女",
+    "raw_titles": [
+      "蚵女"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Li Chia",
+    "original_title": null,
+    "year": 1963,
+    "tmdb_id": 262490
+  },
+  "fa59cbb078b3": {
+    "normalized_title": "海浦春潮",
+    "raw_titles": [
+      "海浦春潮"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Li Chia",
+    "original_title": null,
+    "year": 1960,
+    "tmdb_id": 1828148
+  },
+  "e0c1d0625e5e": {
+    "normalized_title": "禁海黑珍珠",
+    "raw_titles": [
+      "禁海黑珍珠"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "5fa934c2620b": {
+    "normalized_title": "女真珠王",
+    "raw_titles": [
+      "女真珠王"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "志村敏夫",
+    "original_title": null,
+    "year": 1956,
+    "tmdb_id": 173558
+  },
+  "45e91e98628a": {
+    "normalized_title": "男人之禁地",
+    "raw_titles": [
+      "男人之禁地"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "0fbf87ab4263": {
+    "normalized_title": "安納塔漢奇譚",
+    "raw_titles": [
+      "安納塔漢奇譚"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "9f4962142f4b": {
+    "normalized_title": "女與男",
+    "raw_titles": [
+      "女與男"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "蔡繼光",
+    "original_title": null,
+    "year": 1983,
+    "tmdb_id": 186940
+  },
+  "ee70cf2cf0fc": {
+    "normalized_title": "殘菊物語",
+    "raw_titles": [
+      "殘菊物語"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "溝口健二",
+    "original_title": null,
+    "year": 1939,
+    "tmdb_id": 46069
+  },
+  "86268421c44f": {
+    "normalized_title": "國寶",
+    "raw_titles": [
+      "國寶"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Jon Turteltaub",
+    "original_title": null,
+    "year": 2004,
+    "tmdb_id": 2059
+  },
+  "188e4a01264d": {
+    "normalized_title": "慾海奇花",
+    "raw_titles": [
+      "慾海奇花"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "d1d5f4e0416f": {
+    "normalized_title": "近乎正常 - 英國音樂劇現場",
+    "raw_titles": [
+      "近乎正常 - 英國音樂劇現場"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
   }
 }
