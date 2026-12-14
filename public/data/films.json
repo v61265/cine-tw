@@ -1,31 +1,4 @@
 {
-  "cb1aff2042a6": {
-    "normalized_title": "神隱少女",
-    "raw_titles": [
-      "神隱少女"
-    ],
-    "sources": [
-      "spot.org.tw",
-      "ambassador.com.tw"
-    ],
-    "director": "宮﨑駿 Hayao Miyazaki",
-    "original_title": "Spirited Away",
-    "year": 2001
-  },
-  "1ee74e15887b": {
-    "normalized_title": "當風吹來奈義町",
-    "raw_titles": [
-      "當風吹來奈義町"
-    ],
-    "sources": [
-      "spot.org.tw",
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "深田晃司 FUKADA Koji",
-    "original_title": "Nagi Notes",
-    "year": 2026
-  },
   "257434387dc3": {
     "normalized_title": "燕尾蝶 4K全新修復版",
     "raw_titles": [
@@ -50,6 +23,18 @@
     "director": "侯孝賢 HOU Hsiao-Hsien",
     "original_title": "Goodbye South, Goodbye",
     "year": 1996
+  },
+  "993a80ab0880": {
+    "normalized_title": "泡泡糖女孩",
+    "raw_titles": [
+      "泡泡糖女孩"
+    ],
+    "sources": [
+      "spot.org.tw"
+    ],
+    "director": "洪玉桔 Priscilla ANG Geck-geck",
+    "original_title": "Ah girl",
+    "year": 2026
   },
   "a522a46b333c": {
     "normalized_title": "復仇者聯盟:末日崛起",
@@ -310,6 +295,19 @@
     "year": 2026,
     "tmdb_id": 1317410
   },
+  "1ee74e15887b": {
+    "normalized_title": "當風吹來奈義町",
+    "raw_titles": [
+      "當風吹來奈義町"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "深田晃司",
+    "original_title": null,
+    "year": 2026
+  },
   "39607d00fb5b": {
     "normalized_title": "微笑之後:曾雅妮",
     "raw_titles": [
@@ -387,6 +385,19 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1433055
+  },
+  "cb1aff2042a6": {
+    "normalized_title": "神隱少女",
+    "raw_titles": [
+      "神隱少女"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "宮崎駿",
+    "original_title": null,
+    "year": 2001,
+    "tmdb_id": 129
   },
   "8652a357ee33": {
     "normalized_title": "歡迎光臨魔法秘境",
@@ -474,7 +485,7 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Barbara Miller",
+    "director": "Philip Delaquis",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
@@ -514,317 +525,5 @@
     "director": "侯孝賢",
     "original_title": null,
     "year": 2026
-  },
-  "1cab79dd98fa": {
-    "normalized_title": "34街的奇蹟",
-    "raw_titles": [
-      "34街的奇蹟 Miracle on 34th Street"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "列斯梅菲爾德 Les MAYFIELD",
-    "original_title": null,
-    "year": 1994
-  },
-  "b0041f451821": {
-    "normalized_title": "鼠門秀",
-    "raw_titles": [
-      "鼠門秀 Decorado"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "亞伯托瓦奎茲 Alberto VÁZQUEZ",
-    "original_title": null,
-    "year": 2025
-  },
-  "df3fc305f0c4": {
-    "normalized_title": "見晴世代",
-    "raw_titles": [
-      "見晴世代 Brand New Landscape"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "團塚唯我 DANZUKA Yuiga",
-    "original_title": null,
-    "year": 2026
-  },
-  "a19901d02995": {
-    "normalized_title": "南國再見,南國",
-    "raw_titles": [
-      "南國再見，南國 Goodbye South, Goodbye"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "侯孝賢 HOU Hsiao-hsien",
-    "original_title": null,
-    "year": 1996
-  },
-  "74b3c71333c9": {
-    "normalized_title": "千禧曼波",
-    "raw_titles": [
-      "千禧曼波 Millennium Mambo"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "侯孝賢 HOU Hsiao-hsien",
-    "original_title": null,
-    "year": 2001
-  },
-  "df8c6c82456f": {
-    "normalized_title": "迴山",
-    "raw_titles": [
-      "迴山 Etude"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "林佑恩 LIN Yu-en",
-    "original_title": null,
-    "year": 2026
-  },
-  "b9846a40ae1c": {
-    "normalized_title": "12月|長短腳電影院—蘿拉的魔法鋼琴",
-    "raw_titles": [
-      "12月｜長短腳電影院—蘿拉的魔法鋼琴"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "詳見各短片介紹",
-    "original_title": null,
-    "year": null
-  },
-  "09bc841418e3": {
-    "normalized_title": "海上花",
-    "raw_titles": [
-      "海上花 Flower of Shanghai"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "侯孝賢 HOU Hsiao-hsien",
-    "original_title": null,
-    "year": 1998
-  },
-  "30b11e967567": {
-    "normalized_title": "東京教父 4K修復",
-    "raw_titles": [
-      "東京教父 4K修復 Tokyo Godfathers 4K Restoration"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "今敏 KON Satoshi",
-    "original_title": null,
-    "year": 2003
-  },
-  "67b352b58d94": {
-    "normalized_title": "快樂腳",
-    "raw_titles": [
-      "快樂腳"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "喬治·米勒",
-    "original_title": null,
-    "year": 2006,
-    "tmdb_id": 9836
-  },
-  "4e36af7db210": {
-    "normalized_title": "喵的奇幻漂流",
-    "raw_titles": [
-      "喵的奇幻漂流"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "金茲斯·巴洛迪斯",
-    "original_title": null,
-    "year": 2024,
-    "tmdb_id": 823219
-  },
-  "b0d972dcde46": {
-    "normalized_title": "徵婚啟事",
-    "raw_titles": [
-      "徵婚啟事（數位修復版）"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "陳國富",
-    "original_title": null,
-    "year": 1998,
-    "tmdb_id": 77825
-  },
-  "64584f76cdd0": {
-    "normalized_title": "異星入境",
-    "raw_titles": [
-      "異星入境"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "丹尼·維勒納夫",
-    "original_title": null,
-    "year": 2016,
-    "tmdb_id": 329865
-  },
-  "ce263ae5ee7e": {
-    "normalized_title": "接觸未來",
-    "raw_titles": [
-      "接觸未來"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "羅勃·辛密克斯",
-    "original_title": null,
-    "year": 1997,
-    "tmdb_id": 686
-  },
-  "1fc4bfcc9107": {
-    "normalized_title": "第三類接觸",
-    "raw_titles": [
-      "第三類接觸"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "史蒂芬·史匹柏",
-    "original_title": null,
-    "year": 1977,
-    "tmdb_id": 840
-  },
-  "f4765bf99d7c": {
-    "normalized_title": "蚵女",
-    "raw_titles": [
-      "蚵女"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "Li Chia",
-    "original_title": null,
-    "year": 1963,
-    "tmdb_id": 262490
-  },
-  "fa59cbb078b3": {
-    "normalized_title": "海浦春潮",
-    "raw_titles": [
-      "海浦春潮"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "Li Chia",
-    "original_title": null,
-    "year": 1960,
-    "tmdb_id": 1828148
-  },
-  "e0c1d0625e5e": {
-    "normalized_title": "禁海黑珍珠",
-    "raw_titles": [
-      "禁海黑珍珠"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": null,
-    "original_title": null,
-    "year": null
-  },
-  "5fa934c2620b": {
-    "normalized_title": "女真珠王",
-    "raw_titles": [
-      "女真珠王"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "志村敏夫",
-    "original_title": null,
-    "year": 1956,
-    "tmdb_id": 173558
-  },
-  "45e91e98628a": {
-    "normalized_title": "男人之禁地",
-    "raw_titles": [
-      "男人之禁地"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": null,
-    "original_title": null,
-    "year": null
-  },
-  "9f4962142f4b": {
-    "normalized_title": "女與男",
-    "raw_titles": [
-      "女與男"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "蔡繼光",
-    "original_title": null,
-    "year": 1983,
-    "tmdb_id": 186940
-  },
-  "ee70cf2cf0fc": {
-    "normalized_title": "殘菊物語",
-    "raw_titles": [
-      "殘菊物語"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "溝口健二",
-    "original_title": null,
-    "year": 1939,
-    "tmdb_id": 46069
-  },
-  "86268421c44f": {
-    "normalized_title": "國寶",
-    "raw_titles": [
-      "國寶"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": "Jon Turteltaub",
-    "original_title": null,
-    "year": 2004,
-    "tmdb_id": 2059
-  },
-  "188e4a01264d": {
-    "normalized_title": "慾海奇花",
-    "raw_titles": [
-      "慾海奇花"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": null,
-    "original_title": null,
-    "year": null
-  },
-  "d1d5f4e0416f": {
-    "normalized_title": "近乎正常 - 英國音樂劇現場",
-    "raw_titles": [
-      "近乎正常 - 英國音樂劇現場"
-    ],
-    "sources": [
-      "cloud.culture.tw"
-    ],
-    "director": null,
-    "original_title": null,
-    "year": null
   }
 }
