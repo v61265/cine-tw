@@ -30,7 +30,8 @@
       "泡泡糖女孩"
     ],
     "sources": [
-      "spot.org.tw"
+      "spot.org.tw",
+      "wonderful.movie.com.tw"
     ],
     "director": "洪玉桔 Priscilla ANG Geck-geck",
     "original_title": "Ah girl",
@@ -139,6 +140,19 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1381071
+  },
+  "1e4bebdc4586": {
+    "normalized_title": "毒境突圍",
+    "raw_titles": [
+      "毒境突圍"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Justin Chadwick",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1414413
   },
   "7cd28c6c79ad": {
     "normalized_title": "暴雪",
@@ -347,19 +361,6 @@
     "year": 2026,
     "tmdb_id": 1400336
   },
-  "cabf4a707a42": {
-    "normalized_title": "庫洛魔法使 劇場版:被封印的卡片",
-    "raw_titles": [
-      "庫洛魔法使 劇場版：被封印的卡片"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "浅香守生",
-    "original_title": null,
-    "year": 2000,
-    "tmdb_id": 31347
-  },
   "e0813a8b1d06": {
     "normalized_title": "比爾艾文斯三重奏變",
     "raw_titles": [
@@ -485,7 +486,7 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Philip Delaquis",
+    "director": "Barbara Miller",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
@@ -525,5 +526,233 @@
     "director": "侯孝賢",
     "original_title": null,
     "year": 2026
+  },
+  "b875ffa37006": {
+    "normalized_title": "聽鯨魚在唱歌",
+    "raw_titles": [
+      "聽鯨魚在唱歌"
+    ],
+    "sources": [
+      "wonderful.movie.com.tw"
+    ],
+    "director": "瓦倫丁保利",
+    "original_title": null,
+    "year": 2026
+  },
+  "d2bfd06f78a7": {
+    "normalized_title": "就是柳柳的他",
+    "raw_titles": [
+      "就是柳柳的他"
+    ],
+    "sources": [
+      "wonderful.movie.com.tw"
+    ],
+    "director": "艾力克斯休斯頓費雪 、艾莉諾威爾森",
+    "original_title": null,
+    "year": 2026
+  },
+  "67b352b58d94": {
+    "normalized_title": "快樂腳",
+    "raw_titles": [
+      "快樂腳"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "喬治·米勒",
+    "original_title": null,
+    "year": 2006,
+    "tmdb_id": 9836
+  },
+  "4e36af7db210": {
+    "normalized_title": "喵的奇幻漂流",
+    "raw_titles": [
+      "喵的奇幻漂流"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "金茲斯·巴洛迪斯",
+    "original_title": null,
+    "year": 2024,
+    "tmdb_id": 823219
+  },
+  "b0d972dcde46": {
+    "normalized_title": "徵婚啟事",
+    "raw_titles": [
+      "徵婚啟事（數位修復版）"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "陳國富",
+    "original_title": null,
+    "year": 1998,
+    "tmdb_id": 77825
+  },
+  "64584f76cdd0": {
+    "normalized_title": "異星入境",
+    "raw_titles": [
+      "異星入境"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "丹尼·維勒納夫",
+    "original_title": null,
+    "year": 2016,
+    "tmdb_id": 329865
+  },
+  "ce263ae5ee7e": {
+    "normalized_title": "接觸未來",
+    "raw_titles": [
+      "接觸未來"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "羅勃·辛密克斯",
+    "original_title": null,
+    "year": 1997,
+    "tmdb_id": 686
+  },
+  "1fc4bfcc9107": {
+    "normalized_title": "第三類接觸",
+    "raw_titles": [
+      "第三類接觸"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "史蒂芬·史匹柏",
+    "original_title": null,
+    "year": 1977,
+    "tmdb_id": 840
+  },
+  "f4765bf99d7c": {
+    "normalized_title": "蚵女",
+    "raw_titles": [
+      "蚵女"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Li Chia",
+    "original_title": null,
+    "year": 1963,
+    "tmdb_id": 262490
+  },
+  "fa59cbb078b3": {
+    "normalized_title": "海浦春潮",
+    "raw_titles": [
+      "海浦春潮"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "Li Chia",
+    "original_title": null,
+    "year": 1960,
+    "tmdb_id": 1828148
+  },
+  "e0c1d0625e5e": {
+    "normalized_title": "禁海黑珍珠",
+    "raw_titles": [
+      "禁海黑珍珠"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "5fa934c2620b": {
+    "normalized_title": "女真珠王",
+    "raw_titles": [
+      "女真珠王"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "志村敏夫",
+    "original_title": null,
+    "year": 1956,
+    "tmdb_id": 173558
+  },
+  "45e91e98628a": {
+    "normalized_title": "男人之禁地",
+    "raw_titles": [
+      "男人之禁地"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "9f4962142f4b": {
+    "normalized_title": "女與男",
+    "raw_titles": [
+      "女與男"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "蔡繼光",
+    "original_title": null,
+    "year": 1983,
+    "tmdb_id": 186940
+  },
+  "ee70cf2cf0fc": {
+    "normalized_title": "殘菊物語",
+    "raw_titles": [
+      "殘菊物語"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "溝口健二",
+    "original_title": null,
+    "year": 1939,
+    "tmdb_id": 46069
+  },
+  "86268421c44f": {
+    "normalized_title": "國寶",
+    "raw_titles": [
+      "國寶"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": "李相日",
+    "original_title": null,
+    "year": 2025,
+    "tmdb_id": 1379266
+  },
+  "188e4a01264d": {
+    "normalized_title": "慾海奇花",
+    "raw_titles": [
+      "慾海奇花"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
+  "d1d5f4e0416f": {
+    "normalized_title": "近乎正常 - 英國音樂劇現場",
+    "raw_titles": [
+      "近乎正常 - 英國音樂劇現場"
+    ],
+    "sources": [
+      "cloud.culture.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
   }
 }
