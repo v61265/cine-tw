@@ -31,6 +31,7 @@
     ],
     "sources": [
       "spot.org.tw",
+      "ambassador.com.tw",
       "wonderful.movie.com.tw"
     ],
     "director": "洪玉桔 Priscilla ANG Geck-geck",
@@ -141,6 +142,19 @@
     "year": 2026,
     "tmdb_id": 1381071
   },
+  "ab5494cf6bee": {
+    "normalized_title": "情慾下的自尊:慟哭",
+    "raw_titles": [
+      "情慾下的自尊：慟哭"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "城定秀夫",
+    "original_title": null,
+    "year": 2025,
+    "tmdb_id": 1591402
+  },
   "1e4bebdc4586": {
     "normalized_title": "毒境突圍",
     "raw_titles": [
@@ -153,6 +167,32 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1414413
+  },
+  "b875ffa37006": {
+    "normalized_title": "聽鯨魚在唱歌",
+    "raw_titles": [
+      "聽鯨魚在唱歌"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "瓦倫丁保利",
+    "original_title": null,
+    "year": 2026
+  },
+  "d2bfd06f78a7": {
+    "normalized_title": "就是柳柳的他",
+    "raw_titles": [
+      "就是柳柳的他"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "艾力克斯休斯頓費雪 、艾莉諾威爾森",
+    "original_title": null,
+    "year": 2026
   },
   "7cd28c6c79ad": {
     "normalized_title": "暴雪",
@@ -230,19 +270,6 @@
     "original_title": null,
     "year": 2020,
     "tmdb_id": 629704
-  },
-  "b9300316827a": {
-    "normalized_title": "深淵之上",
-    "raw_titles": [
-      "深淵之上"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Martin Owen",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1198746
   },
   "adaa184c47b3": {
     "normalized_title": "日光",
@@ -335,19 +362,6 @@
     "original_title": null,
     "year": 2026
   },
-  "742b2bd32b43": {
-    "normalized_title": "你與花火與約定",
-    "raw_titles": [
-      "你與花火與約定"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "鈴木慧",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1622621
-  },
   "0314ae5e446d": {
     "normalized_title": "門當父不對之親家駕到",
     "raw_titles": [
@@ -373,19 +387,6 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1378791
-  },
-  "2571c1aee3ed": {
-    "normalized_title": "晚窒息",
-    "raw_titles": [
-      "晚窒息"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "詹家維",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1433055
   },
   "cb1aff2042a6": {
     "normalized_title": "神隱少女",
@@ -425,19 +426,6 @@
     "director": "楊兩全",
     "original_title": null,
     "year": 2026
-  },
-  "ec0058ece279": {
-    "normalized_title": "第四幕",
-    "raw_titles": [
-      "第四幕"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Keane Wong Tak-Kin",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1569664
   },
   "d53698b6ec94": {
     "normalized_title": "重返巔峰北壁",
@@ -486,10 +474,22 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Barbara Miller",
+    "director": "Philip Delaquis",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
+  },
+  "bc935e5a851e": {
+    "normalized_title": "從二十一世紀安全撤離",
+    "raw_titles": [
+      "從二十一世紀安全撤離"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
   },
   "c867b35a9236": {
     "normalized_title": "與達賴喇嘛談心:尋找幸福的智",
@@ -527,29 +527,113 @@
     "original_title": null,
     "year": 2026
   },
-  "b875ffa37006": {
-    "normalized_title": "聽鯨魚在唱歌",
+  "1cab79dd98fa": {
+    "normalized_title": "34街的奇蹟",
     "raw_titles": [
-      "聽鯨魚在唱歌"
+      "34街的奇蹟 Miracle on 34th Street"
     ],
     "sources": [
-      "wonderful.movie.com.tw"
+      "kfa.kcg.gov.tw"
     ],
-    "director": "瓦倫丁保利",
+    "director": "列斯梅菲爾德 Les MAYFIELD",
+    "original_title": null,
+    "year": 1994
+  },
+  "b0041f451821": {
+    "normalized_title": "鼠門秀",
+    "raw_titles": [
+      "鼠門秀 Decorado"
+    ],
+    "sources": [
+      "kfa.kcg.gov.tw"
+    ],
+    "director": "亞伯托瓦奎茲 Alberto VÁZQUEZ",
+    "original_title": null,
+    "year": 2025
+  },
+  "df3fc305f0c4": {
+    "normalized_title": "見晴世代",
+    "raw_titles": [
+      "見晴世代 Brand New Landscape"
+    ],
+    "sources": [
+      "kfa.kcg.gov.tw"
+    ],
+    "director": "團塚唯我 DANZUKA Yuiga",
     "original_title": null,
     "year": 2026
   },
-  "d2bfd06f78a7": {
-    "normalized_title": "就是柳柳的他",
+  "a19901d02995": {
+    "normalized_title": "南國再見,南國",
     "raw_titles": [
-      "就是柳柳的他"
+      "南國再見，南國 Goodbye South, Goodbye"
     ],
     "sources": [
-      "wonderful.movie.com.tw"
+      "kfa.kcg.gov.tw"
     ],
-    "director": "艾力克斯休斯頓費雪 、艾莉諾威爾森",
+    "director": "侯孝賢 HOU Hsiao-hsien",
+    "original_title": null,
+    "year": 1996
+  },
+  "74b3c71333c9": {
+    "normalized_title": "千禧曼波",
+    "raw_titles": [
+      "千禧曼波 Millennium Mambo"
+    ],
+    "sources": [
+      "kfa.kcg.gov.tw"
+    ],
+    "director": "侯孝賢 HOU Hsiao-hsien",
+    "original_title": null,
+    "year": 2001
+  },
+  "df8c6c82456f": {
+    "normalized_title": "迴山",
+    "raw_titles": [
+      "迴山 Etude"
+    ],
+    "sources": [
+      "kfa.kcg.gov.tw"
+    ],
+    "director": "林佑恩 LIN Yu-en",
     "original_title": null,
     "year": 2026
+  },
+  "b9846a40ae1c": {
+    "normalized_title": "12月|長短腳電影院—蘿拉的魔法鋼琴",
+    "raw_titles": [
+      "12月｜長短腳電影院—蘿拉的魔法鋼琴"
+    ],
+    "sources": [
+      "kfa.kcg.gov.tw"
+    ],
+    "director": "詳見各短片介紹",
+    "original_title": null,
+    "year": null
+  },
+  "09bc841418e3": {
+    "normalized_title": "海上花",
+    "raw_titles": [
+      "海上花 Flower of Shanghai"
+    ],
+    "sources": [
+      "kfa.kcg.gov.tw"
+    ],
+    "director": "侯孝賢 HOU Hsiao-hsien",
+    "original_title": null,
+    "year": 1998
+  },
+  "30b11e967567": {
+    "normalized_title": "東京教父 4K修復",
+    "raw_titles": [
+      "東京教父 4K修復 Tokyo Godfathers 4K Restoration"
+    ],
+    "sources": [
+      "kfa.kcg.gov.tw"
+    ],
+    "director": "今敏 KON Satoshi",
+    "original_title": null,
+    "year": 2003
   },
   "67b352b58d94": {
     "normalized_title": "快樂腳",

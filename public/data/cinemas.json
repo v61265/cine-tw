@@ -76,6 +76,13 @@
     "address": null,
     "city": "台北市"
   },
+  "kaohsiung-film-archive": {
+    "name": "高雄市電影館",
+    "chain": null,
+    "is_indie": true,
+    "address": null,
+    "city": "高雄市"
+  },
   "tfai-xinzhuang": {
     "name": "國家電影及視聽文化中心",
     "chain": null,
