@@ -142,6 +142,58 @@
     "year": 2026,
     "tmdb_id": 1381071
   },
+  "91d08f7528aa": {
+    "normalized_title": "情慾下的自尊:終戀",
+    "raw_titles": [
+      "情慾下的自尊：終戀"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "城定秀夫",
+    "original_title": null,
+    "year": 2025,
+    "tmdb_id": 1591609
+  },
+  "5f332df75dd9": {
+    "normalized_title": "時薪三百圓的死神",
+    "raw_titles": [
+      "時薪三百圓的死神"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "酒井麻衣",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1688934
+  },
+  "bd15ba2303f2": {
+    "normalized_title": "鬼夜班",
+    "raw_titles": [
+      "鬼夜班"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Edwin",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1263904
+  },
+  "3bba1c851f98": {
+    "normalized_title": "滄海琴聲",
+    "raw_titles": [
+      "滄海琴聲"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Ervin Han",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 748681
+  },
   "bc935e5a851e": {
     "normalized_title": "從二十一世紀安全撤離",
     "raw_titles": [
@@ -245,19 +297,6 @@
     "year": 2026,
     "tmdb_id": 1769717
   },
-  "4a4cfac7b49c": {
-    "normalized_title": "屍變終夜",
-    "raw_titles": [
-      "屍變終夜"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "David Moreau",
-    "original_title": null,
-    "year": 2024,
-    "tmdb_id": 1262983
-  },
   "c580d12110b8": {
     "normalized_title": "燕尾蝶 4K全新修復",
     "raw_titles": [
@@ -282,19 +321,6 @@
     "original_title": null,
     "year": 2020,
     "tmdb_id": 629704
-  },
-  "adaa184c47b3": {
-    "normalized_title": "日光",
-    "raw_titles": [
-      "日光"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "呂柏勳",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1336116
   },
   "ea33eac27708": {
     "normalized_title": "我就是洛基",
@@ -335,19 +361,6 @@
     "year": 2026,
     "tmdb_id": 1078446
   },
-  "da4cbfcd6a71": {
-    "normalized_title": "悲傷熱帶",
-    "raw_titles": [
-      "悲傷熱帶"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "박훈정",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1317410
-  },
   "1ee74e15887b": {
     "normalized_title": "當風吹來奈義町",
     "raw_titles": [
@@ -360,45 +373,6 @@
     "director": "深田晃司",
     "original_title": null,
     "year": 2026
-  },
-  "39607d00fb5b": {
-    "normalized_title": "微笑之後:曾雅妮",
-    "raw_titles": [
-      "微笑之後：曾雅妮"
-    ],
-    "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "陳惟揚",
-    "original_title": null,
-    "year": 2026
-  },
-  "0314ae5e446d": {
-    "normalized_title": "門當父不對之親家駕到",
-    "raw_titles": [
-      "門當父不對之親家駕到"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "John Hamburg",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1400336
-  },
-  "e0813a8b1d06": {
-    "normalized_title": "比爾艾文斯三重奏變",
-    "raw_titles": [
-      "比爾艾文斯三重奏變"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Grant Gee",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1378791
   },
   "cb1aff2042a6": {
     "normalized_title": "神隱少女",
@@ -439,19 +413,6 @@
     "original_title": null,
     "year": 2026
   },
-  "d53698b6ec94": {
-    "normalized_title": "重返巔峰北壁",
-    "raw_titles": [
-      "重返巔峰北壁"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "王一訢",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1754766
-  },
   "57a7b8a379a8": {
     "normalized_title": "黑球",
     "raw_titles": [
@@ -465,19 +426,6 @@
     "original_title": null,
     "year": 2026
   },
-  "537472b4b77e": {
-    "normalized_title": "名偵探柯南 第30號殺人事件",
-    "raw_titles": [
-      "名偵探柯南 第30號殺人事件"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "鎌仲史陽",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1777750
-  },
   "b46a151b4c24": {
     "normalized_title": "與達賴喇嘛談心:尋找幸福的智慧",
     "raw_titles": [
@@ -486,7 +434,7 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Barbara Miller",
+    "director": "Philip Delaquis",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
@@ -503,18 +451,6 @@
     "original_title": null,
     "year": 2026
   },
-  "be459d5ed0a5": {
-    "normalized_title": "鬼的花嫁",
-    "raw_titles": [
-      "鬼的花嫁"
-    ],
-    "sources": [
-      "wonderful.movie.com.tw"
-    ],
-    "director": "池田千尋",
-    "original_title": null,
-    "year": 2026
-  },
   "9507e041ce60": {
     "normalized_title": "南國再見,南國 4K數位修復",
     "raw_titles": [
@@ -526,113 +462,5 @@
     "director": "侯孝賢",
     "original_title": null,
     "year": 2026
-  },
-  "1cab79dd98fa": {
-    "normalized_title": "34街的奇蹟",
-    "raw_titles": [
-      "34街的奇蹟 Miracle on 34th Street"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "列斯梅菲爾德 Les MAYFIELD",
-    "original_title": null,
-    "year": 1994
-  },
-  "b0041f451821": {
-    "normalized_title": "鼠門秀",
-    "raw_titles": [
-      "鼠門秀 Decorado"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "亞伯托瓦奎茲 Alberto VÁZQUEZ",
-    "original_title": null,
-    "year": 2025
-  },
-  "df3fc305f0c4": {
-    "normalized_title": "見晴世代",
-    "raw_titles": [
-      "見晴世代 Brand New Landscape"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "團塚唯我 DANZUKA Yuiga",
-    "original_title": null,
-    "year": 2026
-  },
-  "a19901d02995": {
-    "normalized_title": "南國再見,南國",
-    "raw_titles": [
-      "南國再見，南國 Goodbye South, Goodbye"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "侯孝賢 HOU Hsiao-hsien",
-    "original_title": null,
-    "year": 1996
-  },
-  "74b3c71333c9": {
-    "normalized_title": "千禧曼波",
-    "raw_titles": [
-      "千禧曼波 Millennium Mambo"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "侯孝賢 HOU Hsiao-hsien",
-    "original_title": null,
-    "year": 2001
-  },
-  "df8c6c82456f": {
-    "normalized_title": "迴山",
-    "raw_titles": [
-      "迴山 Etude"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "林佑恩 LIN Yu-en",
-    "original_title": null,
-    "year": 2026
-  },
-  "b9846a40ae1c": {
-    "normalized_title": "12月|長短腳電影院—蘿拉的魔法鋼琴",
-    "raw_titles": [
-      "12月｜長短腳電影院—蘿拉的魔法鋼琴"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "詳見各短片介紹",
-    "original_title": null,
-    "year": null
-  },
-  "09bc841418e3": {
-    "normalized_title": "海上花",
-    "raw_titles": [
-      "海上花 Flower of Shanghai"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "侯孝賢 HOU Hsiao-hsien",
-    "original_title": null,
-    "year": 1998
-  },
-  "30b11e967567": {
-    "normalized_title": "東京教父 4K修復",
-    "raw_titles": [
-      "東京教父 4K修復 Tokyo Godfathers 4K Restoration"
-    ],
-    "sources": [
-      "kfa.kcg.gov.tw"
-    ],
-    "director": "今敏 KON Satoshi",
-    "original_title": null,
-    "year": 2003
   }
 }
