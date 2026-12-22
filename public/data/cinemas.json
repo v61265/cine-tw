@@ -1,11 +1,4 @@
 {
-  "spot-taipei": {
-    "name": "光點台北",
-    "chain": null,
-    "is_indie": true,
-    "address": null,
-    "city": "台北市"
-  },
   "ambassador-453b2966-f7c2-44a9-b2eb-687493855d0e": {
     "name": "台北長春國賓影城",
     "chain": "ambassador",
