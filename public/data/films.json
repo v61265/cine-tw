@@ -44,7 +44,6 @@
       "（特別場）復仇者聯盟：末日崛起（彩蛋版）",
       "復仇者聯盟：末日崛起（彩蛋版）",
       "（特別場）（INFINITY VISION）復仇者聯盟：末日崛起",
-      "復仇者聯盟：末日崛起",
       "（INFINITY VISION）復仇者聯盟：末日崛起"
     ],
     "sources": [
@@ -59,6 +58,7 @@
     "normalized_title": "跑趴男孩",
     "raw_titles": [
       "（聖誕搶先場）跑趴男孩",
+      "跑趴男孩",
       "跑趴男孩(聖誕搶先場)"
     ],
     "sources": [
@@ -149,6 +149,84 @@
     "original_title": null,
     "year": 2026
   },
+  "1379850d02a8": {
+    "normalized_title": "憤怒鳥玩電影3:全家總動員",
+    "raw_titles": [
+      "憤怒鳥玩電影3：全家總動員"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "John Rice",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1300926
+  },
+  "451cd57b0e96": {
+    "normalized_title": "五月天 5525 大電影:昨日重現",
+    "raw_titles": [
+      "五月天 5525 大電影：昨日重現"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "魏奕旻",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1858633
+  },
+  "e1699b489ded": {
+    "normalized_title": "擺佈",
+    "raw_titles": [
+      "擺佈"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Mark Heyman",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1380163
+  },
+  "789f7eaded88": {
+    "normalized_title": "西元0年",
+    "raw_titles": [
+      "西元０年"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Alejandro Monteverde",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1408207
+  },
+  "be6438e641be": {
+    "normalized_title": "年輕歲月",
+    "raw_titles": [
+      "年輕歲月"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "Lee Kirk",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1432474
+  },
+  "981806833cfe": {
+    "normalized_title": "正義女聲",
+    "raw_titles": [
+      "正義女聲"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": "前田哲",
+    "original_title": null,
+    "year": 2026,
+    "tmdb_id": 1706689
+  },
   "df3fc305f0c4": {
     "normalized_title": "見晴世代",
     "raw_titles": [
@@ -231,19 +309,6 @@
     "original_title": null,
     "year": 2025
   },
-  "ab5494cf6bee": {
-    "normalized_title": "情慾下的自尊:慟哭",
-    "raw_titles": [
-      "情慾下的自尊：慟哭"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "城定秀夫",
-    "original_title": null,
-    "year": 2025,
-    "tmdb_id": 1591402
-  },
   "1e4bebdc4586": {
     "normalized_title": "毒境突圍",
     "raw_titles": [
@@ -321,44 +386,6 @@
     "year": 1998,
     "tmdb_id": 88811
   },
-  "04ae66b9fda0": {
-    "normalized_title": "M.I.S.S.I.O.N.歌劇般的潛入搜查官",
-    "raw_titles": [
-      "M.I.S.S.I.O.N.歌劇般的潛入搜查官"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "後藤庸介",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1769717
-  },
-  "c580d12110b8": {
-    "normalized_title": "燕尾蝶 4K全新修復",
-    "raw_titles": [
-      "燕尾蝶 4K全新修復"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": null,
-    "original_title": null,
-    "year": null
-  },
-  "6113c0b225f6": {
-    "normalized_title": "紐約古書店尋寶記",
-    "raw_titles": [
-      "紐約古書店尋寶記"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "D.W. Young",
-    "original_title": null,
-    "year": 2020,
-    "tmdb_id": 629704
-  },
   "ea33eac27708": {
     "normalized_title": "我就是洛基",
     "raw_titles": [
@@ -371,32 +398,6 @@
     "director": "彼得法拉利 Peter Farrelly",
     "original_title": null,
     "year": 2026
-  },
-  "4d3244ef0a32": {
-    "normalized_title": "戴帽子的貓",
-    "raw_titles": [
-      "戴帽子的貓"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Erica Rivinoja",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1117898
-  },
-  "127c5f64ec57": {
-    "normalized_title": "暴戾夜2",
-    "raw_titles": [
-      "暴戾夜2"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Tommy Wirkola",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1078446
   },
   "1ee74e15887b": {
     "normalized_title": "當風吹來奈義町",
@@ -484,7 +485,7 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Barbara Miller",
+    "director": "Philip Delaquis",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
@@ -511,18 +512,6 @@
       "wonderful.movie.com.tw"
     ],
     "director": "芭芭拉米勒   菲力浦德拉奎斯",
-    "original_title": null,
-    "year": 2026
-  },
-  "257434387dc3": {
-    "normalized_title": "燕尾蝶 4K全新修復版",
-    "raw_titles": [
-      "燕尾蝶 4K全新修復版"
-    ],
-    "sources": [
-      "wonderful.movie.com.tw"
-    ],
-    "director": "岩井俊二",
     "original_title": null,
     "year": 2026
   },
