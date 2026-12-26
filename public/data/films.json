@@ -38,12 +38,24 @@
     "original_title": "Honey and Clover",
     "year": 2006
   },
+  "9b731e6745c6": {
+    "normalized_title": "讓子彈飛 全新4K修復版",
+    "raw_titles": [
+      "（台詞應援場）讓子彈飛　全新４Ｋ修復版"
+    ],
+    "sources": [
+      "ambassador.com.tw"
+    ],
+    "director": null,
+    "original_title": null,
+    "year": null
+  },
   "a522a46b333c": {
     "normalized_title": "復仇者聯盟:末日崛起",
     "raw_titles": [
       "（特別場）復仇者聯盟：末日崛起（彩蛋版）",
-      "復仇者聯盟：末日崛起（彩蛋版）",
       "（特別場）（INFINITY VISION）復仇者聯盟：末日崛起",
+      "復仇者聯盟：末日崛起（彩蛋版）",
       "（INFINITY VISION）復仇者聯盟：末日崛起"
     ],
     "sources": [
@@ -58,16 +70,15 @@
     "normalized_title": "跑趴男孩",
     "raw_titles": [
       "（聖誕搶先場）跑趴男孩",
-      "跑趴男孩",
-      "跑趴男孩(聖誕搶先場)"
+      "跑趴男孩"
     ],
     "sources": [
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
+      "ambassador.com.tw"
     ],
-    "director": "喬丹弗斯特曼",
+    "director": "Jordan Firstman",
     "original_title": null,
-    "year": 2026
+    "year": 2026,
+    "tmdb_id": 1585239
   },
   "52c7659232b8": {
     "normalized_title": "沙丘:第三部",
@@ -96,19 +107,6 @@
     "original_title": null,
     "year": 2026,
     "tmdb_id": 1336116
-  },
-  "cabf4a707a42": {
-    "normalized_title": "庫洛魔法使 劇場版:被封印的卡片",
-    "raw_titles": [
-      "（特別場）庫洛魔法使 劇場版：被封印的卡片"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "浅香守生",
-    "original_title": null,
-    "year": 2000,
-    "tmdb_id": 31347
   },
   "da9bd491d88a": {
     "normalized_title": "高寮大劫",
@@ -485,7 +483,7 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Philip Delaquis",
+    "director": "Barbara Miller",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
