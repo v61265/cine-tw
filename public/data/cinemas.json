@@ -20,11 +20,11 @@
     "address": "桃園市八德區介壽路一段728號",
     "city": "桃園市"
   },
-  "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0": {
-    "name": "林口昕境國賓影城",
+  "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9": {
+    "name": "新莊晶冠國賓影城",
     "chain": "ambassador",
     "is_indie": false,
-    "address": "新北市林口區文化三路一段402巷2號4F",
+    "address": "新北市新莊區五工路66號3樓",
     "city": "新北市"
   },
   "ambassador-f760950a-94b6-4e04-9573-831ed7283c5c": {
@@ -41,13 +41,6 @@
     "address": "屏東市仁愛路90號6樓",
     "city": "屏東市"
   },
-  "ambassador-3301d822-b385-4aa8-a9eb-aa59d58e95c9": {
-    "name": "新莊晶冠國賓影城",
-    "chain": "ambassador",
-    "is_indie": false,
-    "address": "新北市新莊區五工路66號3樓",
-    "city": "新北市"
-  },
   "ambassador-1e42d235-c3cf-4f75-a382-af60f67a4aad": {
     "name": "淡水禮萊國賓影城",
     "chain": "ambassador",
@@ -61,6 +54,13 @@
     "is_indie": false,
     "address": "台北市成都路88號",
     "city": "台北市"
+  },
+  "ambassador-9383c5fa-b4f3-4ba8-ba7a-c25c7df95fd0": {
+    "name": "林口昕境國賓影城",
+    "chain": "ambassador",
+    "is_indie": false,
+    "address": "新北市林口區文化三路一段402巷2號4F",
+    "city": "新北市"
   },
   "ambassador-ec07626b-b382-474e-be39-ad45eac5cd1c": {
     "name": "高雄義大國賓影城",

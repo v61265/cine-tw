@@ -228,7 +228,6 @@
   "df3fc305f0c4": {
     "normalized_title": "見晴世代",
     "raw_titles": [
-      "（影人場）見晴世代",
       "見晴世代",
       "見晴世代 Brand New Landscape"
     ],
@@ -345,18 +344,6 @@
     "director": "艾力克斯休斯頓費雪 、艾莉諾威爾森",
     "original_title": null,
     "year": 2026
-  },
-  "24cb1ba6d135": {
-    "normalized_title": "哥吉拉-0.0 黑白版",
-    "raw_titles": [
-      "哥吉拉-0.0 黑白版"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": null,
-    "original_title": null,
-    "year": null
   },
   "7cd28c6c79ad": {
     "normalized_title": "暴雪",
@@ -483,23 +470,10 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Barbara Miller",
+    "director": "Philip Delaquis",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
-  },
-  "cf2735859d4b": {
-    "normalized_title": "哥吉拉-0.0",
-    "raw_titles": [
-      "哥吉拉-0.0"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "山崎貴",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1381071
   },
   "c867b35a9236": {
     "normalized_title": "與達賴喇嘛談心:尋找幸福的智",
