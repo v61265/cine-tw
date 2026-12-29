@@ -11,20 +11,6 @@
     "original_title": "Goodbye South, Goodbye",
     "year": 1996
   },
-  "993a80ab0880": {
-    "normalized_title": "泡泡糖女孩",
-    "raw_titles": [
-      "泡泡糖女孩"
-    ],
-    "sources": [
-      "spot.org.tw",
-      "ambassador.com.tw",
-      "wonderful.movie.com.tw"
-    ],
-    "director": "洪玉桔 Priscilla ANG Geck-geck",
-    "original_title": "Ah girl",
-    "year": 2026
-  },
   "cec5b90f78ab": {
     "normalized_title": "蜂蜜幸運草",
     "raw_titles": [
@@ -38,6 +24,32 @@
     "original_title": "Honey and Clover",
     "year": 2006
   },
+  "981806833cfe": {
+    "normalized_title": "正義女聲",
+    "raw_titles": [
+      "正義女聲"
+    ],
+    "sources": [
+      "spot.org.tw",
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "前田哲 MAEDA Tetsu",
+    "original_title": "First Voice",
+    "year": 2026
+  },
+  "6732dc1ecdaf": {
+    "normalized_title": "聽媽媽的話",
+    "raw_titles": [
+      "聽媽媽的話"
+    ],
+    "sources": [
+      "spot.org.tw"
+    ],
+    "director": "札維耶多藍 Xavier Dolan",
+    "original_title": "I Killed My Mother",
+    "year": 2009
+  },
   "9b731e6745c6": {
     "normalized_title": "讓子彈飛 全新4K修復版",
     "raw_titles": [
@@ -49,6 +61,20 @@
     "director": null,
     "original_title": null,
     "year": null
+  },
+  "33db5bb996bb": {
+    "normalized_title": "跑趴男孩",
+    "raw_titles": [
+      "（特別場）跑趴男孩",
+      "跑趴男孩"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "喬丹弗斯特曼",
+    "original_title": null,
+    "year": 2026
   },
   "a522a46b333c": {
     "normalized_title": "復仇者聯盟:末日崛起",
@@ -116,19 +142,6 @@
     "original_title": null,
     "year": 2026
   },
-  "33db5bb996bb": {
-    "normalized_title": "跑趴男孩",
-    "raw_titles": [
-      "跑趴男孩"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "Jordan Firstman",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1585239
-  },
   "1379850d02a8": {
     "normalized_title": "憤怒鳥玩電影3:全家總動員",
     "raw_titles": [
@@ -193,19 +206,6 @@
     "original_title": null,
     "year": 2025,
     "tmdb_id": 1432474
-  },
-  "981806833cfe": {
-    "normalized_title": "正義女聲",
-    "raw_titles": [
-      "正義女聲"
-    ],
-    "sources": [
-      "ambassador.com.tw"
-    ],
-    "director": "前田哲",
-    "original_title": null,
-    "year": 2026,
-    "tmdb_id": 1706689
   },
   "df3fc305f0c4": {
     "normalized_title": "見晴世代",
@@ -287,6 +287,19 @@
     "director": "亞伯托瓦奎茲 Alberto VÁZQUEZ",
     "original_title": null,
     "year": 2025
+  },
+  "993a80ab0880": {
+    "normalized_title": "泡泡糖女孩",
+    "raw_titles": [
+      "泡泡糖女孩"
+    ],
+    "sources": [
+      "ambassador.com.tw",
+      "wonderful.movie.com.tw"
+    ],
+    "director": "洪玉桔",
+    "original_title": null,
+    "year": 2026
   },
   "1e4bebdc4586": {
     "normalized_title": "毒境突圍",
@@ -465,7 +478,7 @@
     "sources": [
       "ambassador.com.tw"
     ],
-    "director": "Philip Delaquis",
+    "director": "Barbara Miller",
     "original_title": null,
     "year": 2024,
     "tmdb_id": 1340449
@@ -932,7 +945,7 @@
     "sources": [
       "cloud.culture.tw"
     ],
-    "director": "莊益增",
+    "director": "Yen Lan-Chuan",
     "original_title": null,
     "year": 2011,
     "tmdb_id": 137402
